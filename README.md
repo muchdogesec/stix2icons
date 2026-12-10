@@ -175,10 +175,6 @@ If you want us to publish your icon in this repository for everyone to use, make
 * [This work is an expansion of the STIX objects created by EclecticIQ](https://github.com/eclecticiq/stix-icons/)
 * [It is also heavily inspired by this work from Bret Jordan](https://github.com/freetaxii/stix2-graphics)
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## Licenses
 
 * Code: [Apache 2.0](/LICENSE)
